@@ -6,19 +6,28 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: sofia-pages
   cancel-in-progress: false
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      pages: write
+    outputs:
+      source: ${{ steps.pages.outputs.source }}
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: false
+          ref: main
+          fetch-depth: 0
+      - name: Recover immutable archive if already extracted
+        run: |
+          if [ ! -f sofia-pages-3c9cf2dd.zip ]; then
+            git show b5eb5d11e2e23705b98f74f333d3c3d68f162d82:sofia-pages-3c9cf2dd.zip > sofia-pages-3c9cf2dd.zip
+          fi
       - name: Verify and extract exact reviewed artifact
         shell: bash
         run: |
@@ -54,11 +63,63 @@ jobs:
                   assert hashlib.sha256(data).hexdigest()==digest
               print('Verified and extracted 61 files, including .nojekyll')
           PY
+      - name: Commit only the verified static tree
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp -a verified-site/. .
+          git add -f -- .nojekyll index.html 404.html favicon.ico sofia-icon.png sofia-register.js sofia-sw.js sofia.webmanifest _expo assets
+          git rm --ignore-unmatch -- sofia-pages-3c9cf2dd.zip
+          rm -f -- sofia-pages-3c9cf2dd.zip
+          python3 - <<'PY'
+          import hashlib, pathlib, subprocess
+          paths = [p for p in pathlib.Path('verified-site').rglob('*') if p.is_file()]
+          assert len(paths) == 61
+          for p in paths:
+              n = p.relative_to('verified-site').as_posix()
+              staged = subprocess.check_output(['git', 'show', ':'+n])
+              assert hashlib.sha256(staged).digest() == hashlib.sha256(p.read_bytes()).digest(), n
+          print('All 61 staged files match the verified archive byte for byte')
+          PY
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Install verified SOFIA static release 3c9cf2dd (61 files)'
+            git push origin HEAD:main
+          fi
+          echo "Static commit: $(git rev-parse HEAD)"
+      - name: Read current Pages publication source
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api repos/alliking0666/sofia-web/pages > "$RUNNER_TEMP/sofia-pages.json"
+          python3 - <<'PY'
+          import json, os, pathlib
+          p=json.loads(pathlib.Path(os.environ['RUNNER_TEMP'], 'sofia-pages.json').read_text())
+          mode=p.get('build_type')
+          if mode=='legacy':
+              assert p.get('source') == {'branch':'main','path':'/'}, 'Select main / (root) in Pages settings'
+          assert mode in ('legacy','workflow'), 'Unknown Pages source'
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: f.write('source='+mode+'\n')
+          PY
+      - name: Request Pages branch build
+        if: steps.pages.outputs.source == 'legacy'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST repos/alliking0666/sofia-web/pages/builds
       - uses: actions/upload-pages-artifact@v3
+        if: steps.pages.outputs.source == 'workflow'
         with:
           path: verified-site
   deploy:
     needs: verify
+    if: needs.verify.outputs.source == 'workflow'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     runs-on: ubuntu-latest
     timeout-minutes: 5
     environment:
