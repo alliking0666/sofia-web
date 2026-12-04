@@ -1,0 +1,1 @@
+if ('serviceWorker' in navigator && window.isSecureContext) { window.addEventListener('load', () => { navigator.serviceWorker.register("/sofia-web/sofia-sw.js", {scope:"/sofia-web/"}).catch(() => console.warn('S.O.F.I.A. offline setup failed')); }); }

@@ -1,0 +1,1 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return u}}),r(d[0]),r(d[1]);var n=r(d[2]),t=r(d[3]),c=(r(d[4]),r(d[5]));function u(){const{screen:u}=(0,t.useLocalSearchParams)();Array.isArray(u);return(0,c.jsx)(n.SofiaBrowserAccountScreen,{})}},764,[12,104,798,785,799,6]);

@@ -1,0 +1,40 @@
+{
+  "packages": [
+    {
+      "name": "@wllama/wllama",
+      "version": "4.0.0",
+      "integrity": "sha512-fIDWRlHPT9J+kLQouL0PPSVYfrnNz3WkKRA2QvJCW+gd8Fk50MNfe1tj/per7EG60CQwd8gFvaK/DoHHzttnJA==",
+      "upstreamCommit": "2944227fdf911c04434ee28ca5a3d406eeddea96",
+      "licenseSource": "package-and-reviewed-upstream",
+      "artifacts": [
+        {
+          "path": "wllama.js",
+          "size": 196172,
+          "sha256": "062c3fbaa266dea3ee991c699c176c21cf22e7199b0cac6481182b8708fc703b"
+        },
+        {
+          "path": "wllama.wasm",
+          "size": 10838652,
+          "sha256": "b012436a101ede8c877f2d26644c3181429d4fb8da4fd90c356110d86bfd74a6"
+        }
+      ]
+    },
+    {
+      "name": "@wllama/wllama-compat",
+      "version": "4.0.0",
+      "integrity": "sha512-bE6VOBRrDhpU11gfMfQ2Xsf7DJSWtiqJeRPt1mZq0EAov4LoJ0Z3ZnYP9eRFMAIcDo6BJW6ek0vAMtUE6QjVIQ==",
+      "upstreamCommit": "2944227fdf911c04434ee28ca5a3d406eeddea96",
+      "licenseSource": "reviewed-upstream",
+      "artifacts": [
+        {
+          "path": "compat.wasm",
+          "size": 17641894,
+          "sha256": "6c5445f579a152c19ccad65aacebb57084d1db2f1b87ad473fa3acc0051ac72f"
+        }
+      ]
+    }
+  ],
+  "llamaCppCommit": "0b51bb2fed322bc884f96f98db340e2b0f6ea176",
+  "noticeBlob": "e122efc8c0472cfaf88cf225fe166ae1ac260468",
+  "llamaNoticeBlob": "e7dca554bcb802f98408383a864404e3aa4eacca"
+}
