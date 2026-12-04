@@ -1,0 +1,66 @@
+S.O.F.I.A. static release 3c9cf2dd
+ZIP SHA-256: 2e6e1fddb716247cd2c89915836af44841692a751189b0f788580d0cffa72c95
+Files: 61
+Type | Bytes | SHA-256 | Relative path
+
+TEXT | 0 | e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 | .nojekyll
+TEXT | 1618 | 73a201dd096475d60b82197e449d8ff2be53e09fe5829bbec9a412f2a53893c9 | 404.html
+TEXT | 1133 | c1c8240a8a61edd012d79626ac544edf834328197bdae6aee3e6ecc00d78ef35 | _expo/static/js/web/+not-found-16709ceaea4c6bbbccc615ee778e5a25.js
+TEXT | 379 | 5a1416ab6f95f8d176a5d2db89b02c2f98f80c34e5f28a74a00a18a4c492503b | _expo/static/js/web/[...screen]-54cf6218514626d469707ab5ea009364.js
+TEXT | 379 | 68c293b3ca919cdad042504621cac0111f201529597e7362b2c78d41afadf91e | _expo/static/js/web/[...screen]-a10944ce47c3146892fc68507b886b02.js
+TEXT | 527121 | e7b6d233e6411b43c619adeb30a7ba306f5d35029af4f3c55339ffd579638b1b | _expo/static/js/web/__common-05c446d576ab2809dd5a20ccc44ca6d8.js
+TEXT | 3803 | bcba8c97237de4c5314c739c0aca09b2f505b99e2611f42de6b332688a4c0420 | _expo/static/js/web/__expo-metro-runtime-b6df207378fad70f7d5676de945fdb11.js
+TEXT | 1973 | 4655756a08ab1666a60fa47bbdef542475817fc9d5855889790973c09b0ab8c6 | _expo/static/js/web/_layout-bfe4f3f1dc20cd2ecdd3293b0aa3386a.js
+TEXT | 6838 | 9be60d24833882a02906110317573cfcbe283a0cfb53ab5928ad35364acdf8ab | _expo/static/js/web/about-75a6fa6b3f4dd358b9da75ee1315c2c5.js
+TEXT | 8707 | d74658ffc8203ba7472d23b690f1466c5f3636c60fa56c2e3619c7571833119d | _expo/static/js/web/agents-912b7b484923ff388fa6fc9229feca08.js
+TEXT | 14548 | 34399ba7a417f95da4d92165afcfac341c63ed4ed11efac809f08f493367cece | _expo/static/js/web/automation-9033b271b84a39bfaa3b4fcfc5ee328d.js
+TEXT | 23404 | 72941269e517da067cc26c6a2fc58807596357e43056cc239a0fd2974b9f846f | _expo/static/js/web/backup-bb548986a36286d5e19d0681eb20f71f.js
+TEXT | 10048 | 3f6a0ded6fb0c9cfb480f7358d3679713b9e296f76dff8e0f9d88248d1210bc2 | _expo/static/js/web/chat-96d12c133edfad16554bca9205d41f09.js
+TEXT | 283 | cc7161c79ab1665939d9defae9753cf08cb820178b0f6b81550f82377b4b18fc | _expo/static/js/web/code-5e450899ab8b0394ead20a9367ae14ee.js
+TEXT | 287 | afaf1f697658f4f32d28f29f417d3010a4d46f368f25068b95206457f60c9d57 | _expo/static/js/web/creative-da2a67e32e21d80e22cbd98065c0b901.js
+TEXT | 6155 | 5573b12d6d1d1241af37d2a9265d6feda04b291a065c06d7b6afe50ed07acab4 | _expo/static/js/web/diagnostics-7849c6cc3e70a5f8b4a7b4ab95210537.js
+TEXT | 166117 | fd050d8c3aee7d7b3b9bb61740fdc322c86467c2c2871f13f350409d1474ea57 | _expo/static/js/web/documents-e29fa715fc7562d38e687499a10b6990.js
+TEXT | 1129862 | b20e0d729d6d18088c101a66712b15d6d31ebc841829d49bcf9cd37db39f07d6 | _expo/static/js/web/entry-c7a7da60a91e4bfead0d079f3520205c.js
+TEXT | 47534 | 4326eae9cdad8b6defecc988dfb38b0d20ad2612d2d0ef1f1e108d77dd385d6d | _expo/static/js/web/index-5204232560c877e88d3b886980323d04.js
+TEXT | 10239 | 6832a5a543d0a7bf76180e176dff98fdb72c701e75ae9335a19aeca54ae67847 | _expo/static/js/web/knowledge-038c682098345c6d98a7705a8bdd5f1d.js
+TEXT | 28022 | 6211cef930434e2a9ff54137d9f0601c395c7c5082b295c7cc1c5a96bb9142c7 | _expo/static/js/web/memory-8d4be11145f8b55ee14bc9255ce95a4a.js
+TEXT | 22976 | 3fbe266fcb3fa082d00c67a21460af2e2b64213f1f5a42598e7c65d77842f7ca | _expo/static/js/web/models-d3d752f984a8146bcd435391049913fa.js
+TEXT | 287 | d7c22a8ede78a3335d8f40b735a2f1579858b0b1c0885c2dd981af3d031c130b | _expo/static/js/web/research-eeb37fb5432ec5fa78db93752346ad61.js
+TEXT | 16349 | a1a059d29ad566fa7802231a757ec34c2eee11f859f3fc47a12d4fca41dbd20e | _expo/static/js/web/robotics-0e2ce9f094966532ec598f1636195606.js
+TEXT | 8590 | 7cb742671ecc32b5e243a9bc1f10732b25ea255cc1eb51ece1756cb772e0560a | _expo/static/js/web/security-b9fe078f995c709cb20c99ef4f78ed5d.js
+TEXT | 15242 | 8997aec2b5f7263a60a49e3b2f66e386a69cbf500ed4810427d012663b1f648e | _expo/static/js/web/self-496df40a6c7eeb8e88cd4b8593b0ccf9.js
+TEXT | 27631 | 3cc1c7c603b9341b5e432521ed06e4b16b96cdb5fda62cd214e5bbeaf7002ac6 | _expo/static/js/web/settings-18c6929578c9bf164f2402848af192bc.js
+TEXT | 24666 | 49c2c26b714c45ba2ebd33a8dedde9f49a795f9154ad370ad98136fc58f7931f | _expo/static/js/web/vision-d6a35a2f9d32038bd5ff70a97219caed.js
+TEXT | 70233 | 0e25e33d4285215dc567c064b42c6da714c38d7ce6979a1fa59e9854840a0922 | _expo/static/js/web/voice-2d920b3a77c484ecbd4f34d9bc7c85ed.js
+BINARY | 9456 | 6deca32b56b97fa1fa87facd6996b46cc45190a553400e7febdf1d2093099b57 | assets/node_modules/expo-router/assets/arrow_down.017bc6ba3fc25503e5eb5e53826d48a8.png
+BINARY | 469 | c15ec72a74d13957211808313d5c35deb7f7606c6d22dbddceb0000d4e0547ad | assets/node_modules/expo-router/assets/error.d1ea1496f9057eb392d5bbf3732a61b7.png
+BINARY | 138 | a69a2edb5b6c60b8433d5b6d23c69f520ccd8a602f3f60e7996e489718bc175c | assets/node_modules/expo-router/assets/file.19eeb73b9593a38f8e9f418337fc7d10.png
+BINARY | 188 | 708a79cf561b8a2a4850ce0254584d3a5231046be08fb7fadf4b6edfdb31178b | assets/node_modules/expo-router/assets/forward.d8b800c443b8972542883e0b9de2bdc6.png
+BINARY | 364 | 27f4d229d440925bf7212d5dfffa45d596b2c7b3bb2905c96b839b2081a1dbeb | assets/node_modules/expo-router/assets/pkg.ab19f4cbc543357183a20571f68380a3.png
+BINARY | 653 | 9adb8c5efca932e2b732b293da813bd2e31952263056bce9e2517fec0f0b6a76 | assets/node_modules/expo-router/assets/react-navigation/elements/back-icon-mask.0a328cd9c1afd0afe8e3b1ec5165b1b4.png
+BINARY | 207 | 84cf5eb3b20250f69e0e4733beb4da5f417f0682892a5ad1b5e62570753c21b1 | assets/node_modules/expo-router/assets/react-navigation/elements/back-icon.35ba0eaec5a4f5ed12ca16fabeae451d.png
+BINARY | 220 | d03a5cd7a66ef10c5147916f9d5878b2d0a0a5ad46f405a31cd9967efaa55afd | assets/node_modules/expo-router/assets/react-navigation/elements/clear-icon.c94f6478e7ae0cdd9f15de1fcb9e5e55.png
+BINARY | 334 | ab5613d2ce70fa67c5926e831353664945199fc195fa6fe76c5fe3cec452e31a | assets/node_modules/expo-router/assets/react-navigation/elements/clear-icon.c94f6478e7ae0cdd9f15de1fcb9e5e55@2x.png
+BINARY | 502 | c4e54e6a0a7de636aa153378fbc62ea4a41695bfedf807f90df7b18ffd733f67 | assets/node_modules/expo-router/assets/react-navigation/elements/clear-icon.c94f6478e7ae0cdd9f15de1fcb9e5e55@3x.png
+BINARY | 645 | c86bb485eee687e06c500fc4234f51a6784b4530c2ae11d0c76481110bce3105 | assets/node_modules/expo-router/assets/react-navigation/elements/clear-icon.c94f6478e7ae0cdd9f15de1fcb9e5e55@4x.png
+BINARY | 141 | b1bc1810ca23e2c38cd76971c43591d726161061240d8b792b05757196ddb528 | assets/node_modules/expo-router/assets/react-navigation/elements/close-icon.808e1b1b9b53114ec2838071a7e6daa7.png
+BINARY | 201 | cbdf9213e55f65c48d076acd8423b7c9aee4f1b81101ff6c95a38c4cd8a86461 | assets/node_modules/expo-router/assets/react-navigation/elements/close-icon.808e1b1b9b53114ec2838071a7e6daa7@2x.png
+BINARY | 266 | d05c9d30d79f45a78e5585a2e7ec67c6a06a883dd9137e1d5059e8c87b33ce76 | assets/node_modules/expo-router/assets/react-navigation/elements/close-icon.808e1b1b9b53114ec2838071a7e6daa7@3x.png
+BINARY | 332 | 2325c53a73e54c438cbbc60dffdd8b513d471ba42e2f56713ef404b95e0ca1fc | assets/node_modules/expo-router/assets/react-navigation/elements/close-icon.808e1b1b9b53114ec2838071a7e6daa7@4x.png
+BINARY | 928 | 5d075e0c287c4f4441b5b5c8fc7ea5cd27c11bb617ecea09755955bcb1889083 | assets/node_modules/expo-router/assets/react-navigation/elements/search-icon.286d67d3f74808a60a78d3ebf1a5fb57.png
+BINARY | 465 | acf691957a3bcce7d195856dce98a5cf14dce10bea28aa5c10b3550c078e23b5 | assets/node_modules/expo-router/assets/sitemap.412dd9275b6b48ad28f5e3d81bb1f626.png
+BINARY | 4752 | efc79da3c4c97dfb1571bff6202958ab0529c5aa31e8392600578b3e359d1447 | assets/node_modules/expo-router/assets/unmatched.20e71bdf79e3a97bf55fd9e164041578.png
+TEXT | 1071 | 5866e3bd7e3cbd3f7c8bea6efd8a1e7fa7cc8de68c30f428aff7c6584a0fb720 | assets/sofia-engine/LICENSE-compat.txt
+TEXT | 1078 | 94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d | assets/sofia-engine/LICENSE-llama-cpp.txt
+TEXT | 1071 | 5866e3bd7e3cbd3f7c8bea6efd8a1e7fa7cc8de68c30f428aff7c6584a0fb720 | assets/sofia-engine/LICENSE-wllama.txt
+TEXT | 1392 | b384fcd22b86d1578233bb4b41fe16debcf6fa203eccbb599ab403ba1985b953 | assets/sofia-engine/PROVENANCE.txt
+BINARY | 17641894 | 6c5445f579a152c19ccad65aacebb57084d1db2f1b87ad473fa3acc0051ac72f | assets/sofia-engine/compat.wasm
+TEXT | 196172 | 062c3fbaa266dea3ee991c699c176c21cf22e7199b0cac6481182b8708fc703b | assets/sofia-engine/wllama.js
+BINARY | 10838652 | b012436a101ede8c877f2d26644c3181429d4fb8da4fd90c356110d86bfd74a6 | assets/sofia-engine/wllama.wasm
+TEXT | 1921 | 5949c9d29c8c78325281f850303cb10141ea48f91bdbfe867e916ea08be00270 | assets/sofia-engine/worker.js
+BINARY | 14510 | 8184b2ca6c201c87bade03c6d01497e4cd1a416046ca8a48db0ae3c3c758fc8c | favicon.ico
+TEXT | 1618 | 73a201dd096475d60b82197e449d8ff2be53e09fe5829bbec9a412f2a53893c9 | index.html
+BINARY | 393493 | 119462bb78eb240a65c869fc067ee599639b3cb5a41953f25c07b17d2a8c7e0f | sofia-icon.png
+TEXT | 252 | 9aaac94c6d05f81f0aa7ea99a48a405896dbe0f1455fe6dde91e640594b5f687 | sofia-register.js
+TEXT | 5771 | bb115c4eb5a905b470077760e51355349fe353b6e1e2c46700c33c097b94668d | sofia-sw.js
+TEXT | 374 | 11581f94762cb1a3096966e3b28b92156c359f21c75af5d441544ec163707adf | sofia.webmanifest
